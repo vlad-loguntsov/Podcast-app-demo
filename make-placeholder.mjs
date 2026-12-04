@@ -154,6 +154,36 @@ const placeholder = {
       Object.keys(content.onboarding.covers).map((id) => [id, [pic("cover")]]),
     ),
   },
+  admin: {
+    account: { name: "Admin Name", initials: "AN", email: "admin@example.com" },
+    users: content.admin.users.map((user, i) => ({
+      ...user,
+      id: `user-${i + 1}`,
+      name: `User Name ${i + 1}`,
+      email: `user${i + 1}@example.com`,
+      ...(user.avatar && { avatar: pic("person") }),
+      ...(user.blocked && {
+        blocked: { ...user.blocked, by: "Admin Name", reason: "Reason text." },
+      }),
+      ...(user.violations && {
+        violations: user.violations.map((violation) => ({
+          ...violation,
+          title: "Violation",
+          detail: "What happened",
+          ...(violation.picture && { picture: pic("person") }),
+        })),
+      }),
+      activity: user.activity.map((group) => ({
+        ...group,
+        events: group.events.map((event) => ({
+          ...event,
+          action: "Action",
+          ...(event.picture && { picture: pic("person") }),
+          ...(event.target && { target: "Object of the action" }),
+        })),
+      })),
+    })),
+  },
 };
 fs.writeFileSync(
   "src/flows/_mocks/placeholder.json",

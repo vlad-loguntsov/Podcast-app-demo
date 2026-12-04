@@ -19,6 +19,10 @@
   #install-app:active {
     transform: scale(0.97);
   }
+  /* The admin panel uses the whole window. */
+  body:has([data-admin]) #install-app {
+    display: none;
+  }
   @media (max-width: 799px), (display-mode: standalone) {
     #install-app {
       display: none;
