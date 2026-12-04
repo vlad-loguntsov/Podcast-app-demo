@@ -1,0 +1,47 @@
+<!-- Demo site only: the cache, and "Install app" in Chrome on a computer,
+         beside the phone column. Phones get the browser's own prompt. -->
+<style>
+  #install-app {
+    position: fixed;
+    top: 24px;
+    right: 24px;
+    z-index: 100;
+    padding: 12px 20px;
+    border: 0;
+    border-radius: 999px;
+    background: #fff;
+    color: #0b0b0f;
+    font:
+      600 15px/1.3 system-ui,
+      sans-serif;
+    cursor: pointer;
+  }
+  #install-app:active {
+    transform: scale(0.97);
+  }
+  @media (max-width: 799px), (display-mode: standalone) {
+    #install-app {
+      display: none;
+    }
+  }
+</style>
+<button id="install-app" type="button" hidden>Install app</button>
+<script>
+  if ("serviceWorker" in navigator)
+    addEventListener("load", () =>
+      navigator.serviceWorker.register("__BASE__sw.js"),
+    );
+  const installButton = document.getElementById("install-app");
+  let installPrompt;
+  addEventListener("beforeinstallprompt", (event) => {
+    if (!matchMedia("(min-width: 800px)").matches) return;
+    event.preventDefault();
+    installPrompt = event;
+    installButton.hidden = false;
+  });
+  installButton.addEventListener("click", () => {
+    installButton.hidden = true;
+    installPrompt.prompt();
+  });
+  addEventListener("appinstalled", () => (installButton.hidden = true));
+</script>

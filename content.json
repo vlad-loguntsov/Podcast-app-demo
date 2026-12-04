@@ -3,14 +3,14 @@
     "name": "Jordan Davis",
     "initials": "JD",
     "email": "jordan.davis@example.com",
-    "avatar": "/media/images/host-05.jpg"
+    "avatar": "/media/images/host-05.webp"
   },
   "leagues": [
     {
       "id": "cpl",
       "name": "Coastal Pro League",
       "shortName": "League",
-      "logo": "/media/design/logo-league.jpg",
+      "logo": "/media/design/logo-league.webp",
       "badge": "Playoffs",
       "context": "Divisional round"
     },
@@ -18,13 +18,13 @@
       "id": "cha",
       "name": "Coastal Hoops Association",
       "shortName": "Hoops",
-      "logo": "/media/images/news-01-basketball-action.jpg"
+      "logo": "/media/images/news-01-basketball-action.webp"
     },
     {
       "id": "cil",
       "name": "Coastal Ice League",
       "shortName": "Ice",
-      "logo": "/media/images/news-07-hockey.jpg",
+      "logo": "/media/images/news-07-hockey.webp",
       "badge": "Offseason",
       "context": "Free agency"
     }
@@ -33,27 +33,27 @@
     {
       "id": "harbor-city",
       "name": "Harbor City",
-      "image": "/media/images/city-01.jpg"
+      "image": "/media/images/city-01.webp"
     },
     {
       "id": "lakeview",
       "name": "Lakeview",
-      "image": "/media/images/city-02.jpg"
+      "image": "/media/images/city-02.webp"
     },
     {
       "id": "bay-city",
       "name": "Bay City",
-      "image": "/media/images/city-03.jpg"
+      "image": "/media/images/city-03.webp"
     },
     {
       "id": "westport",
       "name": "Westport",
-      "image": "/media/images/team-bg-stadium-aerial.jpg"
+      "image": "/media/images/team-bg-stadium-aerial.webp"
     },
     {
       "id": "northgate",
       "name": "Northgate",
-      "image": "/media/images/team-bg-stadium-night.jpg"
+      "image": "/media/images/team-bg-stadium-night.webp"
     }
   ],
   "categories": [
@@ -93,12 +93,12 @@
       "shortName": "Hawks",
       "leagueId": "cpl",
       "cityId": "harbor-city",
-      "logo": "/media/design/logo-hawks.jpg",
+      "logo": "/media/design/logo-hawks.webp",
       "monogram": "H",
       "card": "/media/design/card-hawks.webp",
-      "background": "/media/images/team-bg-stadium-night.jpg",
+      "background": "/media/images/team-bg-stadium-night.webp",
       "backgroundVideo": "/media/video/bg-football-packed-stadium.mp4",
-      "backgroundPoster": "/media/posters/bg-football-packed-stadium.jpg",
+      "backgroundPoster": "/media/posters/bg-football-packed-stadium.webp",
       "about": "Founded 1961 · 3 championships. The city's team since the harbor days.",
       "achievements": [
         "3 league titles",
@@ -114,12 +114,12 @@
       "shortName": "Bears",
       "leagueId": "cpl",
       "cityId": "lakeview",
-      "logo": "/media/design/logo-bears.jpg",
+      "logo": "/media/design/logo-bears.webp",
       "monogram": "B",
       "card": "/media/design/card-bears.webp",
-      "background": "/media/images/team-bg-stadium-aerial.jpg",
+      "background": "/media/images/team-bg-stadium-aerial.webp",
       "backgroundVideo": "/media/video/bg-rugby-packed-stadium.mp4",
-      "backgroundPoster": "/media/posters/bg-rugby-packed-stadium.jpg",
+      "backgroundPoster": "/media/posters/bg-rugby-packed-stadium.webp",
       "about": "Founded 1948 · 2 championships. Built on defense and cold Sundays.",
       "achievements": [
         "2 league titles",
@@ -135,12 +135,12 @@
       "shortName": "Ravens",
       "leagueId": "cpl",
       "cityId": "bay-city",
-      "logo": "/media/design/logo-ravens.jpg",
+      "logo": "/media/design/logo-ravens.webp",
       "monogram": "R",
       "card": "/media/design/card-ravens.webp",
-      "background": "/media/posters/bg-field-night-aerial.jpg",
+      "background": "/media/posters/bg-field-night-aerial.webp",
       "backgroundVideo": "/media/video/bg-field-night-aerial.mp4",
-      "backgroundPoster": "/media/posters/bg-field-night-aerial.jpg",
+      "backgroundPoster": "/media/posters/bg-field-night-aerial.webp",
       "about": "Founded 1972 · 1 championship. Loud crowd, faster offense.",
       "achievements": ["1 league title", "4 division titles"],
       "followed": true
@@ -151,7 +151,7 @@
       "shortName": "Wolves",
       "leagueId": "cpl",
       "cityId": "westport",
-      "logo": "/media/design/logo-wolves.jpg",
+      "logo": "/media/design/logo-wolves.webp",
       "monogram": "W",
       "about": "Founded 1966. A coastal club with a young core.",
       "achievements": ["2 division titles"],
@@ -162,7 +162,7 @@
       "name": "Summit Stags",
       "shortName": "Stags",
       "leagueId": "cpl",
-      "logo": "/media/design/logo-stags.jpg",
+      "logo": "/media/design/logo-stags.webp",
       "monogram": "S",
       "about": "Founded 1959. Mountain air, long drives.",
       "achievements": ["1 league title"],
@@ -173,7 +173,7 @@
       "name": "Kingsbridge Knights",
       "shortName": "Knights",
       "leagueId": "cpl",
-      "logo": "/media/design/logo-knights.jpg",
+      "logo": "/media/design/logo-knights.webp",
       "monogram": "K",
       "about": "Founded 1981. Known for the river stadium.",
       "achievements": ["3 division titles"],
@@ -184,7 +184,7 @@
       "name": "Millbrook Mustangs",
       "shortName": "Mustangs",
       "leagueId": "cpl",
-      "logo": "/media/design/logo-mustangs.jpg",
+      "logo": "/media/design/logo-mustangs.webp",
       "monogram": "M",
       "about": "Founded 1990. The youngest club in the league.",
       "achievements": ["1 division title"],
@@ -196,7 +196,7 @@
       "shortName": "Comets",
       "leagueId": "cpl",
       "cityId": "northgate",
-      "logo": "/media/design/logo-comets.jpg",
+      "logo": "/media/design/logo-comets.webp",
       "monogram": "N",
       "about": "Founded 1975. Fast, young and loud.",
       "achievements": ["2 division titles"],
@@ -208,9 +208,9 @@
       "shortName": "Tides",
       "leagueId": "cha",
       "cityId": "harbor-city",
-      "logo": "/media/design/logo-tides.jpg",
+      "logo": "/media/design/logo-tides.webp",
       "monogram": "T",
-      "background": "/media/images/news-01-basketball-action.jpg",
+      "background": "/media/images/news-01-basketball-action.webp",
       "about": "Founded 1968. Harbor City's winter team, sold out since the new arena.",
       "achievements": ["2 league titles", "5 division titles"],
       "followed": false
@@ -221,9 +221,9 @@
       "shortName": "Sharks",
       "leagueId": "cil",
       "cityId": "harbor-city",
-      "logo": "/media/design/logo-sharks.jpg",
+      "logo": "/media/design/logo-sharks.webp",
       "monogram": "S",
-      "background": "/media/images/news-07-hockey.jpg",
+      "background": "/media/images/news-07-hockey.webp",
       "about": "Founded 1977. Fast skaters and the loudest rink on the coast.",
       "achievements": ["1 league title", "3 division titles"],
       "followed": false
@@ -234,7 +234,7 @@
       "shortName": "Lynx",
       "leagueId": "cha",
       "cityId": "lakeview",
-      "logo": "/media/design/logo-lynx.jpg",
+      "logo": "/media/design/logo-lynx.webp",
       "monogram": "L",
       "about": "Founded 1984. A young roster that runs every possession.",
       "achievements": ["1 division title"],
@@ -246,7 +246,7 @@
       "shortName": "Blizzard",
       "leagueId": "cil",
       "cityId": "bay-city",
-      "logo": "/media/design/logo-blizzard.jpg",
+      "logo": "/media/design/logo-blizzard.webp",
       "monogram": "B",
       "about": "Founded 1992. Built on goaltending and long road trips.",
       "achievements": ["2 division titles"],
@@ -258,7 +258,7 @@
       "id": "mateo-torres",
       "name": "Mateo Torres",
       "role": "Host, Hawks Daily",
-      "photo": "/media/images/host-01.jpg",
+      "photo": "/media/images/host-01.webp",
       "bio": "Covered the Hawks for nine seasons, from the press box to the locker room. Before the mic he ran the beat for the Harbor City paper. Ask him about the 14-win season.",
       "showIds": ["hawks-daily", "league-daily"]
     },
@@ -266,7 +266,7 @@
       "id": "dan-whitaker",
       "name": "Dan Whitaker",
       "role": "Analyst, Film Room",
-      "photo": "/media/images/host-02.jpg",
+      "photo": "/media/images/host-02.webp",
       "bio": "Former linebacker who breaks down every snap on tape. Six seasons on the field, ten in the film room. He still draws every play by hand first.",
       "showIds": ["hawks-film-room"]
     },
@@ -274,7 +274,7 @@
       "id": "theo-navarro",
       "name": "Theo Navarro",
       "role": "Host, Bears Today",
-      "photo": "/media/images/host-03.jpg",
+      "photo": "/media/images/host-03.webp",
       "bio": "Lakeview native and the voice of Bears mornings. Grew up two blocks from the stadium and has not missed a home opener since.",
       "showIds": ["bears-today", "bears-locker-talk"]
     },
@@ -282,7 +282,7 @@
       "id": "nia-reed",
       "name": "Nia Reed",
       "role": "Host, Ravens Weekly",
-      "photo": "/media/images/host-04.jpg",
+      "photo": "/media/images/host-04.webp",
       "bio": "Talks Ravens football, rivals and the long road to January. Joined the network from local radio. Known for the Sunday rival watch.",
       "showIds": ["ravens-weekly"]
     },
@@ -290,7 +290,7 @@
       "id": "elena-brooks",
       "name": "Elena Brooks",
       "role": "Host, League Daily",
-      "photo": "/media/images/host-05.jpg",
+      "photo": "/media/images/host-05.webp",
       "bio": "Tracks every club in the league, one rumor at a time. Spent eight seasons as a league reporter before launching League Daily.",
       "showIds": ["league-daily", "draft-board"]
     },
@@ -298,7 +298,7 @@
       "id": "sam-oconnell",
       "name": "Sam O'Connell",
       "role": "Fantasy analyst",
-      "photo": "/media/images/host-06.jpg",
+      "photo": "/media/images/host-06.webp",
       "bio": "Numbers first, gut second. Fantasy picks every week. Builds her projections from scratch every week and publishes her misses too.",
       "showIds": ["fantasy-huddle", "draft-board"]
     }
@@ -322,7 +322,7 @@
       "teamId": "hawks",
       "categoryId": "film",
       "hostIds": ["dan-whitaker"],
-      "cover": "/media/posters/video-ep-rugby-huddle.jpg",
+      "cover": "/media/posters/video-ep-rugby-huddle.webp",
       "description": "The tape doesn't lie: schemes, matchups and the plays that decided it.",
       "daily": false,
       "followed": true,
@@ -346,7 +346,7 @@
       "teamId": "bears",
       "categoryId": "interviews",
       "hostIds": ["theo-navarro"],
-      "cover": "/media/posters/podcast-studio-two-hosts.jpg",
+      "cover": "/media/posters/podcast-studio-two-hosts.webp",
       "description": "Players and coaches in their own words.",
       "daily": false,
       "followed": false
@@ -368,7 +368,7 @@
       "leagueId": "cpl",
       "categoryId": "daily",
       "hostIds": ["elena-brooks", "mateo-torres"],
-      "cover": "/media/design/logo-league.jpg",
+      "cover": "/media/design/logo-league.webp",
       "description": "Power rankings, rumors and the whole league in 30 minutes.",
       "daily": true,
       "followed": false,
@@ -380,7 +380,7 @@
       "leagueId": "cpl",
       "categoryId": "draft",
       "hostIds": ["elena-brooks", "sam-oconnell"],
-      "cover": "/media/posters/podcast-studio-interview-pro.jpg",
+      "cover": "/media/posters/podcast-studio-interview-pro.webp",
       "description": "Prospects, mock drafts and who needs what.",
       "daily": false,
       "followed": false
@@ -391,7 +391,7 @@
       "leagueId": "cpl",
       "categoryId": "fantasy",
       "hostIds": ["sam-oconnell"],
-      "cover": "/media/posters/bg-football-packed-stadium.jpg",
+      "cover": "/media/posters/bg-football-packed-stadium.webp",
       "description": "Start, sit and waiver picks before every game week.",
       "daily": false,
       "followed": false
@@ -402,7 +402,7 @@
       "teamId": "tides",
       "categoryId": "daily",
       "hostIds": [],
-      "cover": "/media/images/news-01-basketball-action.jpg",
+      "cover": "/media/images/news-01-basketball-action.webp",
       "description": "The Tides before every tip-off: lineups, matchups, one prediction.",
       "daily": true,
       "followed": false
@@ -413,7 +413,7 @@
       "teamId": "sharks",
       "categoryId": "daily",
       "hostIds": [],
-      "cover": "/media/images/news-07-hockey.jpg",
+      "cover": "/media/images/news-07-hockey.webp",
       "description": "Sharks hockey every morning, from the rink to the trade rumors.",
       "daily": true,
       "followed": false
@@ -479,7 +479,7 @@
       "group": "today",
       "audio": "/media/audio/ep01-hawks-daily-trade.mp3",
       "video": "/media/video/video-ep-free-kick-goal.mp4",
-      "poster": "/media/posters/video-ep-free-kick-goal.jpg",
+      "poster": "/media/posters/video-ep-free-kick-goal.webp",
       "tags": []
     },
     {
@@ -493,7 +493,7 @@
       "group": "earlier",
       "audio": "/media/audio/ep04-hawks-film-room-defense.mp3",
       "video": "/media/video/video-ep-rugby-huddle.mp4",
-      "poster": "/media/posters/video-ep-rugby-huddle.jpg",
+      "poster": "/media/posters/video-ep-rugby-huddle.webp",
       "progress": 80,
       "timeLeft": "8 min left",
       "tags": [],
@@ -540,7 +540,7 @@
       "group": "earlier",
       "audio": "/media/audio/ep03-bears-today-injuries.mp3",
       "video": "/media/video/podcast-studio-two-hosts.mp4",
-      "poster": "/media/posters/podcast-studio-two-hosts.jpg",
+      "poster": "/media/posters/podcast-studio-two-hosts.webp",
       "tags": ["Injuries"]
     },
     {
@@ -578,7 +578,7 @@
       "group": "earlier",
       "audio": "/media/audio/ep04-hawks-film-room-defense.mp3",
       "video": "/media/video/podcast-studio-interview-pro.mp4",
-      "poster": "/media/posters/podcast-studio-interview-pro.jpg",
+      "poster": "/media/posters/podcast-studio-interview-pro.webp",
       "tags": [],
       "notes": [
         "Elena and Sam trade picks and opinions.",
@@ -608,7 +608,7 @@
       "group": "earlier",
       "audio": "/media/audio/ep04-hawks-film-room-defense.mp3",
       "video": "/media/video/video-ep-rugby-scrum.mp4",
-      "poster": "/media/posters/video-ep-rugby-scrum.jpg",
+      "poster": "/media/posters/video-ep-rugby-scrum.webp",
       "tags": []
     },
     {
@@ -636,7 +636,7 @@
       "group": "earlier",
       "audio": "/media/audio/ep03-bears-today-injuries.mp3",
       "video": "/media/video/video-ep-futsal-crowd.mp4",
-      "poster": "/media/posters/video-ep-futsal-crowd.jpg",
+      "poster": "/media/posters/video-ep-futsal-crowd.webp",
       "tags": []
     },
     {
@@ -650,7 +650,7 @@
       "group": "earlier",
       "audio": "/media/audio/ep04-hawks-film-room-defense.mp3",
       "video": "/media/video/video-ep-tennis-bag.mp4",
-      "poster": "/media/posters/video-ep-tennis-bag.jpg",
+      "poster": "/media/posters/video-ep-tennis-bag.webp",
       "tags": []
     },
     {
@@ -683,7 +683,7 @@
       "id": "n01",
       "teamId": "hawks",
       "headline": "Hawks finalize a three-team deal before the deadline",
-      "image": "/media/images/news-05-trade-signing.jpg",
+      "image": "/media/images/news-05-trade-signing.webp",
       "time": "1h ago",
       "group": "today",
       "body": [
@@ -715,7 +715,7 @@
       "id": "n03",
       "teamId": "ravens",
       "headline": "\"Sunday is personal\": coach on the rivalry game",
-      "image": "/media/images/news-06-press-interview.jpg",
+      "image": "/media/images/news-06-press-interview.webp",
       "time": "Yesterday",
       "group": "earlier",
       "body": [
@@ -747,7 +747,7 @@
       "id": "n05",
       "teamId": "hawks",
       "headline": "Hawks defense allows the fewest yards in the league",
-      "image": "/media/images/news-02-football-line.jpg",
+      "image": "/media/images/news-02-football-line.webp",
       "time": "Nov 30",
       "group": "earlier",
       "body": [
@@ -764,7 +764,7 @@
       "id": "n06",
       "teamId": "bears",
       "headline": "Injury update: two starters questionable for Sunday",
-      "image": "/media/images/news-04-injury.jpg",
+      "image": "/media/images/news-04-injury.webp",
       "time": "Nov 29",
       "group": "earlier",
       "body": [
@@ -780,7 +780,7 @@
       "id": "n07",
       "teamId": "ravens",
       "headline": "Ravens rookie named player of the week",
-      "image": "/media/images/news-03-coach-whistle.jpg",
+      "image": "/media/images/news-03-coach-whistle.webp",
       "time": "Nov 28",
       "group": "earlier",
       "body": [
@@ -796,7 +796,7 @@
       "id": "n08",
       "teamId": "hawks",
       "headline": "Hawks extend the head coach through 2029",
-      "image": "/media/images/news-01-basketball-action.jpg",
+      "image": "/media/images/news-01-basketball-action.webp",
       "time": "Nov 27",
       "group": "earlier",
       "body": [
@@ -853,7 +853,7 @@
       "id": "s01",
       "title": "Penalty in the final minute",
       "video": "/media/video/short-01-penalty-kick.mp4",
-      "poster": "/media/posters/short-01-penalty-kick.jpg",
+      "poster": "/media/posters/short-01-penalty-kick.webp",
       "source": {
         "kind": "show",
         "id": "hawks-daily"
@@ -867,7 +867,7 @@
       "id": "s02",
       "title": "Night game atmosphere",
       "video": "/media/video/short-02-stadium-match-night.mp4",
-      "poster": "/media/posters/short-02-stadium-match-night.jpg",
+      "poster": "/media/posters/short-02-stadium-match-night.webp",
       "source": {
         "kind": "team",
         "id": "ravens"
@@ -880,7 +880,7 @@
       "id": "s03",
       "title": "Halftime show on wheels",
       "video": "/media/video/short-03-bmx-arena.mp4",
-      "poster": "/media/posters/short-03-bmx-arena.jpg",
+      "poster": "/media/posters/short-03-bmx-arena.webp",
       "source": {
         "kind": "team",
         "id": "bears"
@@ -893,7 +893,7 @@
       "id": "s04",
       "title": "Inside Thursday practice",
       "video": "/media/video/short-04-team-training.mp4",
-      "poster": "/media/posters/short-04-team-training.jpg",
+      "poster": "/media/posters/short-04-team-training.webp",
       "source": {
         "kind": "show",
         "id": "bears-today"
@@ -907,7 +907,7 @@
       "id": "s05",
       "title": "A packed house for the opener",
       "video": "/media/video/short-05-soccer-packed-stadium.mp4",
-      "poster": "/media/posters/short-05-soccer-packed-stadium.jpg",
+      "poster": "/media/posters/short-05-soccer-packed-stadium.webp",
       "source": {
         "kind": "team",
         "id": "hawks"
@@ -920,7 +920,7 @@
       "id": "s06",
       "title": "The tackle everyone is talking about",
       "video": "/media/video/short-06-womens-rugby.mp4",
-      "poster": "/media/posters/short-06-womens-rugby.jpg",
+      "poster": "/media/posters/short-06-womens-rugby.webp",
       "source": {
         "kind": "show",
         "id": "hawks-film-room"
@@ -934,7 +934,7 @@
       "id": "s07",
       "title": "Off-day at the net",
       "video": "/media/video/short-07-volleyball-net.mp4",
-      "poster": "/media/posters/short-07-volleyball-net.jpg",
+      "poster": "/media/posters/short-07-volleyball-net.webp",
       "source": {
         "kind": "show",
         "id": "ravens-weekly"
@@ -949,7 +949,7 @@
       "title": "Playoff Central",
       "subtitle": "Every series, every night",
       "badge": "Playoffs",
-      "image": "/media/images/featured-stadium-night.jpg"
+      "image": "/media/images/featured-stadium-night.webp"
     },
     "showReasons": [
       {
@@ -999,7 +999,7 @@
         "id": "recent-hawks",
         "query": "Harbor City Hawks",
         "label": "Team · Coastal Pro League",
-        "image": "/media/design/logo-hawks.jpg",
+        "image": "/media/design/logo-hawks.webp",
         "monogram": "H",
         "kind": "team"
       },
@@ -1007,7 +1007,7 @@
         "id": "recent-film-room",
         "query": "Film Room",
         "label": "Show · Hawks",
-        "image": "/media/posters/video-ep-rugby-huddle.jpg",
+        "image": "/media/posters/video-ep-rugby-huddle.webp",
         "monogram": "F",
         "kind": "show"
       },
@@ -1015,7 +1015,7 @@
         "id": "recent-mateo",
         "query": "Mateo Torres",
         "label": "Host · Hawks Daily",
-        "image": "/media/images/host-01.jpg",
+        "image": "/media/images/host-01.webp",
         "monogram": "MT",
         "kind": "host"
       }
@@ -1071,158 +1071,158 @@
         "name": "Lakeview Lynx",
         "shortName": "Lynx",
         "leagueId": "mhl",
-        "logo": "/media/design/logo-lynx.jpg"
+        "logo": "/media/design/logo-lynx.webp"
       },
       {
         "id": "bay-city-blaze",
         "name": "Bay City Blaze",
         "shortName": "Blaze",
         "leagueId": "mhl",
-        "logo": "/media/design/logo-blaze.jpg"
+        "logo": "/media/design/logo-blaze.webp"
       },
       {
         "id": "summit-owls",
         "name": "Summit Owls",
         "shortName": "Owls",
         "leagueId": "mhl",
-        "logo": "/media/design/logo-owls.jpg"
+        "logo": "/media/design/logo-owls.webp"
       },
       {
         "id": "harbor-city-tides",
         "name": "Harbor City Tides",
         "shortName": "Tides",
         "leagueId": "mhl",
-        "logo": "/media/design/logo-tides.jpg"
+        "logo": "/media/design/logo-tides.webp"
       },
       {
         "id": "millbrook-miners",
         "name": "Millbrook Miners",
         "shortName": "Miners",
         "leagueId": "sbl",
-        "logo": "/media/design/logo-miners.jpg"
+        "logo": "/media/design/logo-miners.webp"
       },
       {
         "id": "westport-pilots",
         "name": "Westport Pilots",
         "shortName": "Pilots",
         "leagueId": "sbl",
-        "logo": "/media/design/logo-pilots.jpg"
+        "logo": "/media/design/logo-pilots.webp"
       },
       {
         "id": "northgate-foxes",
         "name": "Northgate Foxes",
         "shortName": "Foxes",
         "leagueId": "sbl",
-        "logo": "/media/design/logo-foxes.jpg"
+        "logo": "/media/design/logo-foxes.webp"
       },
       {
         "id": "kingsbridge-crowns",
         "name": "Kingsbridge Crowns",
         "shortName": "Crowns",
         "leagueId": "sbl",
-        "logo": "/media/design/logo-crowns.jpg"
+        "logo": "/media/design/logo-crowns.webp"
       },
       {
         "id": "lakeview-huskies",
         "name": "Lakeview Huskies",
         "shortName": "Huskies",
         "leagueId": "nil",
-        "logo": "/media/design/logo-huskies.jpg"
+        "logo": "/media/design/logo-huskies.webp"
       },
       {
         "id": "summit-glaciers",
         "name": "Summit Glaciers",
         "shortName": "Glaciers",
         "leagueId": "nil",
-        "logo": "/media/design/logo-glaciers.jpg"
+        "logo": "/media/design/logo-glaciers.webp"
       },
       {
         "id": "bay-city-storm",
         "name": "Bay City Storm",
         "shortName": "Storm",
         "leagueId": "nil",
-        "logo": "/media/design/logo-storm.jpg"
+        "logo": "/media/design/logo-storm.webp"
       },
       {
         "id": "harbor-city-anchors",
         "name": "Harbor City Anchors",
         "shortName": "Anchors",
         "leagueId": "nil",
-        "logo": "/media/design/logo-anchors.jpg"
+        "logo": "/media/design/logo-anchors.webp"
       },
       {
         "id": "riverside-state",
         "name": "Riverside State",
         "shortName": "Riverside",
         "leagueId": "cgc",
-        "logo": "/media/design/logo-riverside.jpg"
+        "logo": "/media/design/logo-riverside.webp"
       },
       {
         "id": "hillcrest-tech",
         "name": "Hillcrest Tech",
         "shortName": "Hillcrest",
         "leagueId": "cgc",
-        "logo": "/media/design/logo-hillcrest.jpg"
+        "logo": "/media/design/logo-hillcrest.webp"
       },
       {
         "id": "pinewood-college",
         "name": "Pinewood College",
         "shortName": "Pinewood",
         "leagueId": "cgc",
-        "logo": "/media/design/logo-pinewood.jpg"
+        "logo": "/media/design/logo-pinewood.webp"
       },
       {
         "id": "oak-valley",
         "name": "Oak Valley",
         "shortName": "Oak Valley",
         "leagueId": "cgc",
-        "logo": "/media/design/logo-oak-valley.jpg"
+        "logo": "/media/design/logo-oak-valley.webp"
       },
       {
         "id": "harbor-city-rovers",
         "name": "Harbor City Rovers",
         "shortName": "Rovers",
         "leagueId": "csl",
-        "logo": "/media/design/logo-rovers.jpg"
+        "logo": "/media/design/logo-rovers.webp"
       },
       {
         "id": "westport-united",
         "name": "Westport United",
         "shortName": "United",
         "leagueId": "csl",
-        "logo": "/media/design/logo-united.jpg"
+        "logo": "/media/design/logo-united.webp"
       },
       {
         "id": "lakeview-athletic",
         "name": "Lakeview Athletic",
         "shortName": "Athletic",
         "leagueId": "csl",
-        "logo": "/media/design/logo-athletic.jpg"
+        "logo": "/media/design/logo-athletic.webp"
       },
       {
         "id": "summit-rangers",
         "name": "Summit Rangers",
         "shortName": "Rangers",
         "leagueId": "csl",
-        "logo": "/media/design/logo-rangers.jpg"
+        "logo": "/media/design/logo-rangers.webp"
       }
     ],
     "covers": {
       "cpl": [
-        "/media/images/news-02-football-line.jpg",
-        "/media/posters/bg-football-packed-stadium.jpg",
-        "/media/posters/bg-field-night-aerial.jpg"
+        "/media/images/news-02-football-line.webp",
+        "/media/posters/bg-football-packed-stadium.webp",
+        "/media/posters/bg-field-night-aerial.webp"
       ],
-      "mhl": ["/media/images/news-01-basketball-action.jpg"],
-      "sbl": ["/media/images/news-08-baseball.jpg"],
-      "nil": ["/media/images/news-07-hockey.jpg"],
+      "mhl": ["/media/images/news-01-basketball-action.webp"],
+      "sbl": ["/media/images/news-08-baseball.webp"],
+      "nil": ["/media/images/news-07-hockey.webp"],
       "cgc": [
-        "/media/images/news-02-football-line.jpg",
-        "/media/posters/bg-football-packed-stadium.jpg"
+        "/media/images/news-02-football-line.webp",
+        "/media/posters/bg-football-packed-stadium.webp"
       ],
       "csl": [
-        "/media/posters/short-05-soccer-packed-stadium.jpg",
-        "/media/posters/video-ep-free-kick-goal.jpg"
+        "/media/posters/short-05-soccer-packed-stadium.webp",
+        "/media/posters/video-ep-free-kick-goal.webp"
       ]
     }
   }

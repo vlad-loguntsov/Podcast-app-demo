@@ -19,4 +19,6 @@ After changing the structure of `content.json`, run `node demo/make-placeholder.
 
 From the app folder run `node demo/build-site.mjs /Podcast-app/ <output folder>` and publish the output folder to GitHub Pages of a repository named `Podcast-app`. The first argument is the folder in the site's address.
 
+`site/` holds what only the published demo needs: the cache for repeat visits, the Install app button for Chrome on a computer and the pictures for its install window.
+
 The sample voices are for non-commercial use only. Photos and video are licensed stock.
