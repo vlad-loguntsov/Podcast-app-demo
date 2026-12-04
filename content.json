@@ -1,0 +1,1229 @@
+{
+  "profile": {
+    "name": "Jordan Davis",
+    "initials": "JD",
+    "email": "jordan.davis@example.com",
+    "avatar": "/media/images/host-05.jpg"
+  },
+  "leagues": [
+    {
+      "id": "cpl",
+      "name": "Coastal Pro League",
+      "shortName": "League",
+      "logo": "/media/design/logo-league.jpg",
+      "badge": "Playoffs",
+      "context": "Divisional round"
+    },
+    {
+      "id": "cha",
+      "name": "Coastal Hoops Association",
+      "shortName": "Hoops",
+      "logo": "/media/images/news-01-basketball-action.jpg"
+    },
+    {
+      "id": "cil",
+      "name": "Coastal Ice League",
+      "shortName": "Ice",
+      "logo": "/media/images/news-07-hockey.jpg",
+      "badge": "Offseason",
+      "context": "Free agency"
+    }
+  ],
+  "cities": [
+    {
+      "id": "harbor-city",
+      "name": "Harbor City",
+      "image": "/media/images/city-01.jpg"
+    },
+    {
+      "id": "lakeview",
+      "name": "Lakeview",
+      "image": "/media/images/city-02.jpg"
+    },
+    {
+      "id": "bay-city",
+      "name": "Bay City",
+      "image": "/media/images/city-03.jpg"
+    },
+    {
+      "id": "westport",
+      "name": "Westport",
+      "image": "/media/images/team-bg-stadium-aerial.jpg"
+    },
+    {
+      "id": "northgate",
+      "name": "Northgate",
+      "image": "/media/images/team-bg-stadium-night.jpg"
+    }
+  ],
+  "categories": [
+    {
+      "id": "daily",
+      "name": "Daily shows",
+      "icon": "CalendarDots"
+    },
+    {
+      "id": "film",
+      "name": "Film study",
+      "icon": "FilmSlate"
+    },
+    {
+      "id": "draft",
+      "name": "Draft",
+      "icon": "ListNumbers",
+      "badge": "Draft week",
+      "context": "Mock drafts all week"
+    },
+    {
+      "id": "fantasy",
+      "name": "Fantasy",
+      "icon": "ChartLineUp",
+      "context": "Game week 14"
+    },
+    {
+      "id": "interviews",
+      "name": "Interviews",
+      "icon": "Microphone"
+    }
+  ],
+  "teams": [
+    {
+      "id": "hawks",
+      "name": "Harbor City Hawks",
+      "shortName": "Hawks",
+      "leagueId": "cpl",
+      "cityId": "harbor-city",
+      "logo": "/media/design/logo-hawks.jpg",
+      "monogram": "H",
+      "card": "/media/design/card-hawks.webp",
+      "background": "/media/images/team-bg-stadium-night.jpg",
+      "backgroundVideo": "/media/video/bg-football-packed-stadium.mp4",
+      "backgroundPoster": "/media/posters/bg-football-packed-stadium.jpg",
+      "about": "Founded 1961 · 3 championships. The city's team since the harbor days.",
+      "achievements": [
+        "3 league titles",
+        "7 division titles",
+        "Most wins in a season, 14"
+      ],
+      "followed": true,
+      "newCount": 2
+    },
+    {
+      "id": "bears",
+      "name": "Lakeview Bears",
+      "shortName": "Bears",
+      "leagueId": "cpl",
+      "cityId": "lakeview",
+      "logo": "/media/design/logo-bears.jpg",
+      "monogram": "B",
+      "card": "/media/design/card-bears.webp",
+      "background": "/media/images/team-bg-stadium-aerial.jpg",
+      "backgroundVideo": "/media/video/bg-rugby-packed-stadium.mp4",
+      "backgroundPoster": "/media/posters/bg-rugby-packed-stadium.jpg",
+      "about": "Founded 1948 · 2 championships. Built on defense and cold Sundays.",
+      "achievements": [
+        "2 league titles",
+        "11 playoff runs",
+        "Longest home win streak, 19"
+      ],
+      "followed": true,
+      "newCount": 1
+    },
+    {
+      "id": "ravens",
+      "name": "Bay City Ravens",
+      "shortName": "Ravens",
+      "leagueId": "cpl",
+      "cityId": "bay-city",
+      "logo": "/media/design/logo-ravens.jpg",
+      "monogram": "R",
+      "card": "/media/design/card-ravens.webp",
+      "background": "/media/posters/bg-field-night-aerial.jpg",
+      "backgroundVideo": "/media/video/bg-field-night-aerial.mp4",
+      "backgroundPoster": "/media/posters/bg-field-night-aerial.jpg",
+      "about": "Founded 1972 · 1 championship. Loud crowd, faster offense.",
+      "achievements": ["1 league title", "4 division titles"],
+      "followed": true
+    },
+    {
+      "id": "wolves",
+      "name": "Westport Wolves",
+      "shortName": "Wolves",
+      "leagueId": "cpl",
+      "cityId": "westport",
+      "logo": "/media/design/logo-wolves.jpg",
+      "monogram": "W",
+      "about": "Founded 1966. A coastal club with a young core.",
+      "achievements": ["2 division titles"],
+      "followed": false
+    },
+    {
+      "id": "stags",
+      "name": "Summit Stags",
+      "shortName": "Stags",
+      "leagueId": "cpl",
+      "logo": "/media/design/logo-stags.jpg",
+      "monogram": "S",
+      "about": "Founded 1959. Mountain air, long drives.",
+      "achievements": ["1 league title"],
+      "followed": false
+    },
+    {
+      "id": "knights",
+      "name": "Kingsbridge Knights",
+      "shortName": "Knights",
+      "leagueId": "cpl",
+      "logo": "/media/design/logo-knights.jpg",
+      "monogram": "K",
+      "about": "Founded 1981. Known for the river stadium.",
+      "achievements": ["3 division titles"],
+      "followed": false
+    },
+    {
+      "id": "mustangs",
+      "name": "Millbrook Mustangs",
+      "shortName": "Mustangs",
+      "leagueId": "cpl",
+      "logo": "/media/design/logo-mustangs.jpg",
+      "monogram": "M",
+      "about": "Founded 1990. The youngest club in the league.",
+      "achievements": ["1 division title"],
+      "followed": false
+    },
+    {
+      "id": "comets",
+      "name": "Northgate Comets",
+      "shortName": "Comets",
+      "leagueId": "cpl",
+      "cityId": "northgate",
+      "logo": "/media/design/logo-comets.jpg",
+      "monogram": "N",
+      "about": "Founded 1975. Fast, young and loud.",
+      "achievements": ["2 division titles"],
+      "followed": false
+    },
+    {
+      "id": "tides",
+      "name": "Harbor City Tides",
+      "shortName": "Tides",
+      "leagueId": "cha",
+      "cityId": "harbor-city",
+      "logo": "/media/design/logo-tides.jpg",
+      "monogram": "T",
+      "background": "/media/images/news-01-basketball-action.jpg",
+      "about": "Founded 1968. Harbor City's winter team, sold out since the new arena.",
+      "achievements": ["2 league titles", "5 division titles"],
+      "followed": false
+    },
+    {
+      "id": "sharks",
+      "name": "Harbor City Sharks",
+      "shortName": "Sharks",
+      "leagueId": "cil",
+      "cityId": "harbor-city",
+      "logo": "/media/design/logo-sharks.jpg",
+      "monogram": "S",
+      "background": "/media/images/news-07-hockey.jpg",
+      "about": "Founded 1977. Fast skaters and the loudest rink on the coast.",
+      "achievements": ["1 league title", "3 division titles"],
+      "followed": false
+    },
+    {
+      "id": "lynx",
+      "name": "Lakeview Lynx",
+      "shortName": "Lynx",
+      "leagueId": "cha",
+      "cityId": "lakeview",
+      "logo": "/media/design/logo-lynx.jpg",
+      "monogram": "L",
+      "about": "Founded 1984. A young roster that runs every possession.",
+      "achievements": ["1 division title"],
+      "followed": false
+    },
+    {
+      "id": "blizzard",
+      "name": "Bay City Blizzard",
+      "shortName": "Blizzard",
+      "leagueId": "cil",
+      "cityId": "bay-city",
+      "logo": "/media/design/logo-blizzard.jpg",
+      "monogram": "B",
+      "about": "Founded 1992. Built on goaltending and long road trips.",
+      "achievements": ["2 division titles"],
+      "followed": false
+    }
+  ],
+  "hosts": [
+    {
+      "id": "mateo-torres",
+      "name": "Mateo Torres",
+      "role": "Host, Hawks Daily",
+      "photo": "/media/images/host-01.jpg",
+      "bio": "Covered the Hawks for nine seasons, from the press box to the locker room. Before the mic he ran the beat for the Harbor City paper. Ask him about the 14-win season.",
+      "showIds": ["hawks-daily", "league-daily"]
+    },
+    {
+      "id": "dan-whitaker",
+      "name": "Dan Whitaker",
+      "role": "Analyst, Film Room",
+      "photo": "/media/images/host-02.jpg",
+      "bio": "Former linebacker who breaks down every snap on tape. Six seasons on the field, ten in the film room. He still draws every play by hand first.",
+      "showIds": ["hawks-film-room"]
+    },
+    {
+      "id": "theo-navarro",
+      "name": "Theo Navarro",
+      "role": "Host, Bears Today",
+      "photo": "/media/images/host-03.jpg",
+      "bio": "Lakeview native and the voice of Bears mornings. Grew up two blocks from the stadium and has not missed a home opener since.",
+      "showIds": ["bears-today", "bears-locker-talk"]
+    },
+    {
+      "id": "nia-reed",
+      "name": "Nia Reed",
+      "role": "Host, Ravens Weekly",
+      "photo": "/media/images/host-04.jpg",
+      "bio": "Talks Ravens football, rivals and the long road to January. Joined the network from local radio. Known for the Sunday rival watch.",
+      "showIds": ["ravens-weekly"]
+    },
+    {
+      "id": "elena-brooks",
+      "name": "Elena Brooks",
+      "role": "Host, League Daily",
+      "photo": "/media/images/host-05.jpg",
+      "bio": "Tracks every club in the league, one rumor at a time. Spent eight seasons as a league reporter before launching League Daily.",
+      "showIds": ["league-daily", "draft-board"]
+    },
+    {
+      "id": "sam-oconnell",
+      "name": "Sam O'Connell",
+      "role": "Fantasy analyst",
+      "photo": "/media/images/host-06.jpg",
+      "bio": "Numbers first, gut second. Fantasy picks every week. Builds her projections from scratch every week and publishes her misses too.",
+      "showIds": ["fantasy-huddle", "draft-board"]
+    }
+  ],
+  "shows": [
+    {
+      "id": "hawks-daily",
+      "title": "Hawks Daily",
+      "teamId": "hawks",
+      "categoryId": "daily",
+      "hostIds": ["mateo-torres"],
+      "cover": "/media/design/card-hawks.webp",
+      "description": "Everything Hawks, every weekday morning.",
+      "daily": true,
+      "followed": true,
+      "descriptionMore": "Mateo Torres opens the locker room every weekday: the trade talk, the depth chart and the plan for Sunday, in under 30 minutes."
+    },
+    {
+      "id": "hawks-film-room",
+      "title": "Hawks Film Room",
+      "teamId": "hawks",
+      "categoryId": "film",
+      "hostIds": ["dan-whitaker"],
+      "cover": "/media/posters/video-ep-rugby-huddle.jpg",
+      "description": "The tape doesn't lie: schemes, matchups and the plays that decided it.",
+      "daily": false,
+      "followed": true,
+      "descriptionMore": "Dan Whitaker goes to the tape after every game, and once a month a former teammate joins him on the call."
+    },
+    {
+      "id": "bears-today",
+      "title": "Bears Today",
+      "teamId": "bears",
+      "categoryId": "daily",
+      "hostIds": ["theo-navarro"],
+      "cover": "/media/design/card-bears.webp",
+      "description": "Daily Bears news, injuries and the Sunday outlook.",
+      "daily": true,
+      "followed": true,
+      "descriptionMore": "Theo Navarro with the Bears every morning: injuries, practice notes and the Sunday outlook."
+    },
+    {
+      "id": "bears-locker-talk",
+      "title": "Bears Locker Talk",
+      "teamId": "bears",
+      "categoryId": "interviews",
+      "hostIds": ["theo-navarro"],
+      "cover": "/media/posters/podcast-studio-two-hosts.jpg",
+      "description": "Players and coaches in their own words.",
+      "daily": false,
+      "followed": false
+    },
+    {
+      "id": "ravens-weekly",
+      "title": "Ravens Weekly",
+      "teamId": "ravens",
+      "categoryId": "daily",
+      "hostIds": ["nia-reed"],
+      "cover": "/media/design/card-ravens.webp",
+      "description": "One long look at the Ravens week.",
+      "daily": true,
+      "followed": true
+    },
+    {
+      "id": "league-daily",
+      "title": "League Daily",
+      "leagueId": "cpl",
+      "categoryId": "daily",
+      "hostIds": ["elena-brooks", "mateo-torres"],
+      "cover": "/media/design/logo-league.jpg",
+      "description": "Power rankings, rumors and the whole league in 30 minutes.",
+      "daily": true,
+      "followed": false,
+      "descriptionMore": "Elena Brooks and guests cover all eight clubs: power rankings, rumors and the games that matter this week."
+    },
+    {
+      "id": "draft-board",
+      "title": "Draft Board",
+      "leagueId": "cpl",
+      "categoryId": "draft",
+      "hostIds": ["elena-brooks", "sam-oconnell"],
+      "cover": "/media/posters/podcast-studio-interview-pro.jpg",
+      "description": "Prospects, mock drafts and who needs what.",
+      "daily": false,
+      "followed": false
+    },
+    {
+      "id": "fantasy-huddle",
+      "title": "Fantasy Huddle",
+      "leagueId": "cpl",
+      "categoryId": "fantasy",
+      "hostIds": ["sam-oconnell"],
+      "cover": "/media/posters/bg-football-packed-stadium.jpg",
+      "description": "Start, sit and waiver picks before every game week.",
+      "daily": false,
+      "followed": false
+    },
+    {
+      "id": "tides-tip-off",
+      "title": "Tides Tip-Off",
+      "teamId": "tides",
+      "categoryId": "daily",
+      "hostIds": [],
+      "cover": "/media/images/news-01-basketball-action.jpg",
+      "description": "The Tides before every tip-off: lineups, matchups, one prediction.",
+      "daily": true,
+      "followed": false
+    },
+    {
+      "id": "sharks-power-play",
+      "title": "Sharks Power Play",
+      "teamId": "sharks",
+      "categoryId": "daily",
+      "hostIds": [],
+      "cover": "/media/images/news-07-hockey.jpg",
+      "description": "Sharks hockey every morning, from the rink to the trade rumors.",
+      "daily": true,
+      "followed": false
+    }
+  ],
+  "episodes": [
+    {
+      "id": "e01",
+      "showId": "hawks-daily",
+      "title": "What the trade means for the rotation",
+      "description": "Mateo breaks down the three-team deal and who starts on Sunday.",
+      "duration": "24 min",
+      "durationSeconds": 1440,
+      "published": "Today",
+      "group": "today",
+      "audio": "/media/audio/ep01-hawks-daily-trade.mp3",
+      "progress": 35,
+      "timeLeft": "16 min left",
+      "tags": ["Trade rumors"],
+      "notes": [
+        "Mateo breaks down the three-team deal and who starts on Sunday.",
+        "The new guard changes the rotation more than the box score suggests. Mateo walks through the minutes, the matchups he unlocks and the two players most likely to lose time.",
+        "Plus: what the late-round pick means for the spring, and three questions for Wednesday's first practice."
+      ]
+    },
+    {
+      "id": "e02",
+      "showId": "bears-today",
+      "title": "Injury report and the Sunday outlook",
+      "description": "Two starters are questionable. What it means for the game plan.",
+      "duration": "18 min",
+      "durationSeconds": 1080,
+      "published": "Today",
+      "group": "today",
+      "audio": "/media/audio/ep03-bears-today-injuries.mp3",
+      "tags": ["Injuries"]
+    },
+    {
+      "id": "e03",
+      "showId": "league-daily",
+      "title": "Power rankings, week 12: who climbed, who fell",
+      "description": "Elena and Mateo rank all eight clubs after a wild weekend.",
+      "duration": "31 min",
+      "durationSeconds": 1860,
+      "published": "Today",
+      "group": "today",
+      "audio": "/media/audio/ep04-hawks-film-room-defense.mp3",
+      "tags": ["Game recap"],
+      "notes": [
+        "Elena and Mateo rank all eight clubs after a wild weekend.",
+        "Two clubs jump three spots, last week's leader slides to fourth, and the Hawks' defense finally gets the credit it deserves.",
+        "Each ranking comes with one stat to watch next week."
+      ]
+    },
+    {
+      "id": "e04",
+      "showId": "ravens-weekly",
+      "title": "Rival watch: Sunday preview",
+      "description": "Nia previews the rivalry game and the matchup to watch.",
+      "duration": "15 min",
+      "durationSeconds": 900,
+      "published": "Today",
+      "group": "today",
+      "audio": "/media/audio/ep01-hawks-daily-trade.mp3",
+      "video": "/media/video/video-ep-free-kick-goal.mp4",
+      "poster": "/media/posters/video-ep-free-kick-goal.jpg",
+      "tags": []
+    },
+    {
+      "id": "e05",
+      "showId": "hawks-film-room",
+      "title": "Breaking down the new zone defense",
+      "description": "Dan goes to the tape on the coverage that shut down the deep ball.",
+      "duration": "42 min",
+      "durationSeconds": 2520,
+      "published": "Yesterday",
+      "group": "earlier",
+      "audio": "/media/audio/ep04-hawks-film-room-defense.mp3",
+      "video": "/media/video/video-ep-rugby-huddle.mp4",
+      "poster": "/media/posters/video-ep-rugby-huddle.jpg",
+      "progress": 80,
+      "timeLeft": "8 min left",
+      "tags": [],
+      "notes": [
+        "Dan goes to the tape on the coverage that shut down the deep ball.",
+        "He shows how the safeties rotate late, why the corners play with outside leverage and what the offense tried at halftime.",
+        "Clips are in the video version of this episode."
+      ]
+    },
+    {
+      "id": "e06",
+      "showId": "hawks-daily",
+      "title": "Deadline day: every rumor, ranked",
+      "description": "Which rumors are real and which are noise.",
+      "duration": "27 min",
+      "durationSeconds": 1620,
+      "published": "Yesterday",
+      "group": "earlier",
+      "audio": "/media/audio/ep01-hawks-daily-trade.mp3",
+      "tags": ["Trade rumors"]
+    },
+    {
+      "id": "e07",
+      "showId": "bears-today",
+      "title": "Bears sign a veteran linebacker",
+      "description": "Theo on the signing and where he fits.",
+      "duration": "21 min",
+      "durationSeconds": 1260,
+      "published": "Yesterday",
+      "group": "earlier",
+      "audio": "/media/audio/ep03-bears-today-injuries.mp3",
+      "progress": 55,
+      "timeLeft": "9 min left",
+      "tags": ["Trade rumors"]
+    },
+    {
+      "id": "e08",
+      "showId": "bears-locker-talk",
+      "title": "The quarterback on playing through pain",
+      "description": "A candid sit-down after practice.",
+      "duration": "33 min",
+      "durationSeconds": 1980,
+      "published": "Nov 30",
+      "group": "earlier",
+      "audio": "/media/audio/ep03-bears-today-injuries.mp3",
+      "video": "/media/video/podcast-studio-two-hosts.mp4",
+      "poster": "/media/posters/podcast-studio-two-hosts.jpg",
+      "tags": ["Injuries"]
+    },
+    {
+      "id": "e09",
+      "showId": "ravens-weekly",
+      "title": "Ravens Weekly: the bye week reset",
+      "description": "What to fix before the final stretch.",
+      "duration": "38 min",
+      "durationSeconds": 2280,
+      "published": "Nov 29",
+      "group": "earlier",
+      "audio": "/media/audio/ep04-hawks-film-room-defense.mp3",
+      "tags": []
+    },
+    {
+      "id": "e10",
+      "showId": "league-daily",
+      "title": "Around the league: Monday night fallout",
+      "description": "The calls, the comebacks and the new favorites.",
+      "duration": "27 min",
+      "durationSeconds": 1620,
+      "published": "Nov 29",
+      "group": "earlier",
+      "audio": "/media/audio/ep01-hawks-daily-trade.mp3",
+      "tags": ["Game recap"]
+    },
+    {
+      "id": "e11",
+      "showId": "draft-board",
+      "title": "Mock draft 2.0: the first ten picks",
+      "description": "Elena and Sam trade picks and opinions.",
+      "duration": "45 min",
+      "durationSeconds": 2700,
+      "published": "Nov 28",
+      "group": "earlier",
+      "audio": "/media/audio/ep04-hawks-film-room-defense.mp3",
+      "video": "/media/video/podcast-studio-interview-pro.mp4",
+      "poster": "/media/posters/podcast-studio-interview-pro.jpg",
+      "tags": [],
+      "notes": [
+        "Elena and Sam trade picks and opinions.",
+        "Ten picks, three trades and one quarterback nobody saw coming. Each pick comes with a fit grade and a backup plan."
+      ]
+    },
+    {
+      "id": "e12",
+      "showId": "fantasy-huddle",
+      "title": "Start or sit, week 13",
+      "description": "Sam's picks for the week, position by position.",
+      "duration": "26 min",
+      "durationSeconds": 1560,
+      "published": "Nov 28",
+      "group": "earlier",
+      "audio": "/media/audio/ep03-bears-today-injuries.mp3",
+      "tags": []
+    },
+    {
+      "id": "e13",
+      "showId": "hawks-film-room",
+      "title": "Red zone: why the run game stalls",
+      "description": "Three plays that explain the problem.",
+      "duration": "36 min",
+      "durationSeconds": 2160,
+      "published": "Nov 27",
+      "group": "earlier",
+      "audio": "/media/audio/ep04-hawks-film-room-defense.mp3",
+      "video": "/media/video/video-ep-rugby-scrum.mp4",
+      "poster": "/media/posters/video-ep-rugby-scrum.jpg",
+      "tags": []
+    },
+    {
+      "id": "e14",
+      "showId": "hawks-daily",
+      "title": "Mailbag: your trade questions answered",
+      "description": "Mateo answers the questions you sent in.",
+      "duration": "22 min",
+      "durationSeconds": 1320,
+      "published": "Nov 26",
+      "group": "earlier",
+      "audio": "/media/audio/ep01-hawks-daily-trade.mp3",
+      "progress": 20,
+      "timeLeft": "18 min left",
+      "tags": ["Trade rumors"]
+    },
+    {
+      "id": "e15",
+      "showId": "ravens-weekly",
+      "title": "Training camp tape: the rookies",
+      "description": "First looks at the rookie class.",
+      "duration": "29 min",
+      "durationSeconds": 1740,
+      "published": "Nov 25",
+      "group": "earlier",
+      "audio": "/media/audio/ep03-bears-today-injuries.mp3",
+      "video": "/media/video/video-ep-futsal-crowd.mp4",
+      "poster": "/media/posters/video-ep-futsal-crowd.jpg",
+      "tags": []
+    },
+    {
+      "id": "e16",
+      "showId": "league-daily",
+      "title": "Coaching hot seat: who is next?",
+      "description": "Pressure builds at three clubs.",
+      "duration": "24 min",
+      "durationSeconds": 1440,
+      "published": "Nov 24",
+      "group": "earlier",
+      "audio": "/media/audio/ep04-hawks-film-room-defense.mp3",
+      "video": "/media/video/video-ep-tennis-bag.mp4",
+      "poster": "/media/posters/video-ep-tennis-bag.jpg",
+      "tags": []
+    },
+    {
+      "id": "e17",
+      "showId": "tides-tip-off",
+      "title": "Tides at the break: who closes games?",
+      "description": "A look at the late-game lineup and the minutes behind it.",
+      "duration": "19 min",
+      "durationSeconds": 1140,
+      "published": "Nov 24",
+      "group": "earlier",
+      "audio": "/media/audio/ep01-hawks-daily-trade.mp3",
+      "tags": []
+    },
+    {
+      "id": "e18",
+      "showId": "sharks-power-play",
+      "title": "Power play units, reshuffled",
+      "description": "New lines, a new goalie plan and the road trip ahead.",
+      "duration": "23 min",
+      "durationSeconds": 1380,
+      "published": "Nov 23",
+      "group": "earlier",
+      "audio": "/media/audio/ep03-bears-today-injuries.mp3",
+      "tags": []
+    }
+  ],
+  "news": [
+    {
+      "id": "n01",
+      "teamId": "hawks",
+      "headline": "Hawks finalize a three-team deal before the deadline",
+      "image": "/media/images/news-05-trade-signing.jpg",
+      "time": "1h ago",
+      "group": "today",
+      "body": [
+        "The Hawks closed a three-team deal minutes before the deadline, adding a starting guard and a late-round pick.",
+        "The new guard is expected to practice on Wednesday and start on Sunday.",
+        "In return, Harbor City sent a backup receiver and a future pick to the two other clubs. The coach called the guard the missing piece of a line that allowed nine sacks in the last three games.",
+        "Fans will get a first look at Wednesday's open practice. Hawks Daily breaks down what the deal means for the rotation, and who loses snaps.",
+        "The front office says the roster is set for the stretch run. There is no room left under the cap for another move."
+      ],
+      "relatedEpisodeIds": ["e01", "e06"],
+      "tags": ["Trade rumors"]
+    },
+    {
+      "id": "n02",
+      "teamId": "bears",
+      "headline": "Starting quarterback limited in practice again",
+      "time": "2h ago",
+      "group": "today",
+      "body": [
+        "The Bears' starting quarterback was limited for a second straight day.",
+        "The team will update his status on Friday.",
+        "He threw during the walkthrough but sat out team drills. The backup took most of the first-team snaps.",
+        "The coach would not rule him out for Sunday. Bears Today has the latest from practice."
+      ],
+      "relatedEpisodeIds": ["e02"],
+      "tags": ["Injuries"]
+    },
+    {
+      "id": "n03",
+      "teamId": "ravens",
+      "headline": "\"Sunday is personal\": coach on the rivalry game",
+      "image": "/media/images/news-06-press-interview.jpg",
+      "time": "Yesterday",
+      "group": "earlier",
+      "body": [
+        "The Ravens coach kept it short at the podium: Sunday is personal.",
+        "Bay City has lost the last two meetings.",
+        "The coach spent most of the week on the run defense, which gave up 160 yards in the last meeting.",
+        "Players echoed him in the locker room. The game kicks off Sunday afternoon at Bay City.",
+        "Ravens Weekly previews the matchup to watch."
+      ],
+      "relatedEpisodeIds": ["e04"],
+      "tags": []
+    },
+    {
+      "id": "n04",
+      "teamId": "bears",
+      "headline": "Bears sign a veteran linebacker",
+      "time": "Yesterday",
+      "group": "earlier",
+      "body": [
+        "The Bears signed a veteran linebacker to a one-year deal.",
+        "He adds depth after two injuries at the position.",
+        "The linebacker played eleven seasons and started every game last year. He is expected to join the rotation right away.",
+        "To make room, the Bears moved a rookie to the practice squad."
+      ],
+      "relatedEpisodeIds": ["e07"],
+      "tags": ["Trade rumors"]
+    },
+    {
+      "id": "n05",
+      "teamId": "hawks",
+      "headline": "Hawks defense allows the fewest yards in the league",
+      "image": "/media/images/news-02-football-line.jpg",
+      "time": "Nov 30",
+      "group": "earlier",
+      "body": [
+        "The new zone defense has held opponents to the fewest yards per game.",
+        "The Film Room breaks down why it works.",
+        "Opponents are averaging under 260 yards a game since the switch. Only one team has scored more than twenty points.",
+        "Dan Whitaker counts three changes: a deeper safety, quicker rotations and fewer blitzes on early downs.",
+        "The real test comes next month against the league's top offense."
+      ],
+      "relatedEpisodeIds": ["e05"],
+      "tags": ["Game recap"]
+    },
+    {
+      "id": "n06",
+      "teamId": "bears",
+      "headline": "Injury update: two starters questionable for Sunday",
+      "image": "/media/images/news-04-injury.jpg",
+      "time": "Nov 29",
+      "group": "earlier",
+      "body": [
+        "Two Bears starters are listed as questionable.",
+        "Both took part in a light walkthrough.",
+        "The coach called both players day to day. A final decision will come after Saturday's walkthrough.",
+        "If neither plays, two second-year players will make their first starts."
+      ],
+      "relatedEpisodeIds": ["e02", "e08"],
+      "tags": ["Injuries"]
+    },
+    {
+      "id": "n07",
+      "teamId": "ravens",
+      "headline": "Ravens rookie named player of the week",
+      "image": "/media/images/news-03-coach-whistle.jpg",
+      "time": "Nov 28",
+      "group": "earlier",
+      "body": [
+        "The Ravens rookie earned player of the week honors after two scores.",
+        "He is the first rookie to win it this season.",
+        "His two scores came on the opening drive and in the final minute. He also led the team in tackles on special teams.",
+        "Coaches say his playing time will grow over the last five games."
+      ],
+      "relatedEpisodeIds": ["e15"],
+      "tags": ["Game recap"]
+    },
+    {
+      "id": "n08",
+      "teamId": "hawks",
+      "headline": "Hawks extend the head coach through 2029",
+      "image": "/media/images/news-01-basketball-action.jpg",
+      "time": "Nov 27",
+      "group": "earlier",
+      "body": [
+        "The Hawks signed their head coach to a three-year extension.",
+        "He is 31–14 since taking over.",
+        "Under his watch the Hawks reached the playoffs twice and won the division last season.",
+        "The extension keeps the current staff together through the 2029 season."
+      ],
+      "relatedEpisodeIds": ["e14"],
+      "tags": []
+    },
+    {
+      "id": "n09",
+      "teamId": "ravens",
+      "headline": "Ravens rally late to take the opener in overtime",
+      "time": "3h ago",
+      "group": "today",
+      "body": [
+        "Two scores in the last four minutes forced overtime, and a field goal on the first drive won it.",
+        "The defense held the opponent to three points after halftime."
+      ],
+      "relatedEpisodeIds": ["e03"],
+      "tags": ["Game recap"]
+    },
+    {
+      "id": "n10",
+      "teamId": "hawks",
+      "headline": "Hawks shop a backup guard as the deadline nears",
+      "time": "5h ago",
+      "group": "today",
+      "body": [
+        "Two teams have asked about the Hawks' backup guard this week.",
+        "The front office wants a pick in return, not a player."
+      ],
+      "relatedEpisodeIds": ["e01"],
+      "tags": ["Trade rumors"]
+    },
+    {
+      "id": "n11",
+      "teamId": "cpl",
+      "headline": "League sets the dates for the winter showcase",
+      "time": "Nov 26",
+      "group": "earlier",
+      "body": [
+        "The showcase returns in mid-January with eight teams.",
+        "Tickets go on sale next week."
+      ],
+      "relatedEpisodeIds": ["e10"],
+      "tags": []
+    }
+  ],
+  "shorts": [
+    {
+      "id": "s01",
+      "title": "Penalty in the final minute",
+      "video": "/media/video/short-01-penalty-kick.mp4",
+      "poster": "/media/posters/short-01-penalty-kick.jpg",
+      "source": {
+        "kind": "show",
+        "id": "hawks-daily"
+      },
+      "teamId": "hawks",
+      "date": "Today",
+      "episodeId": "e01",
+      "isNew": true
+    },
+    {
+      "id": "s02",
+      "title": "Night game atmosphere",
+      "video": "/media/video/short-02-stadium-match-night.mp4",
+      "poster": "/media/posters/short-02-stadium-match-night.jpg",
+      "source": {
+        "kind": "team",
+        "id": "ravens"
+      },
+      "teamId": "ravens",
+      "date": "Today",
+      "isNew": true
+    },
+    {
+      "id": "s03",
+      "title": "Halftime show on wheels",
+      "video": "/media/video/short-03-bmx-arena.mp4",
+      "poster": "/media/posters/short-03-bmx-arena.jpg",
+      "source": {
+        "kind": "team",
+        "id": "bears"
+      },
+      "teamId": "bears",
+      "date": "Yesterday",
+      "isNew": true
+    },
+    {
+      "id": "s04",
+      "title": "Inside Thursday practice",
+      "video": "/media/video/short-04-team-training.mp4",
+      "poster": "/media/posters/short-04-team-training.jpg",
+      "source": {
+        "kind": "show",
+        "id": "bears-today"
+      },
+      "teamId": "bears",
+      "date": "Yesterday",
+      "episodeId": "e02",
+      "isNew": false
+    },
+    {
+      "id": "s05",
+      "title": "A packed house for the opener",
+      "video": "/media/video/short-05-soccer-packed-stadium.mp4",
+      "poster": "/media/posters/short-05-soccer-packed-stadium.jpg",
+      "source": {
+        "kind": "team",
+        "id": "hawks"
+      },
+      "teamId": "hawks",
+      "date": "2d ago",
+      "isNew": false
+    },
+    {
+      "id": "s06",
+      "title": "The tackle everyone is talking about",
+      "video": "/media/video/short-06-womens-rugby.mp4",
+      "poster": "/media/posters/short-06-womens-rugby.jpg",
+      "source": {
+        "kind": "show",
+        "id": "hawks-film-room"
+      },
+      "teamId": "hawks",
+      "date": "3d ago",
+      "episodeId": "e05",
+      "isNew": false
+    },
+    {
+      "id": "s07",
+      "title": "Off-day at the net",
+      "video": "/media/video/short-07-volleyball-net.mp4",
+      "poster": "/media/posters/short-07-volleyball-net.jpg",
+      "source": {
+        "kind": "show",
+        "id": "ravens-weekly"
+      },
+      "teamId": "ravens",
+      "date": "4d ago",
+      "isNew": false
+    }
+  ],
+  "browse": {
+    "featured": {
+      "title": "Playoff Central",
+      "subtitle": "Every series, every night",
+      "badge": "Playoffs",
+      "image": "/media/images/featured-stadium-night.jpg"
+    },
+    "showReasons": [
+      {
+        "id": "league-daily",
+        "reason": "Hawks fans start their day here"
+      },
+      {
+        "id": "bears-locker-talk",
+        "reason": "Rival · playing the Hawks on Sunday"
+      },
+      {
+        "id": "draft-board",
+        "reason": "Tracks the Hawks' first-round pick"
+      },
+      {
+        "id": "fantasy-huddle",
+        "reason": "Three Hawks starters in this week's picks"
+      }
+    ],
+    "teamReasons": [
+      {
+        "id": "hawks",
+        "reason": "Most followed in the network"
+      },
+      {
+        "id": "bears",
+        "reason": "12,400 fans joined this month"
+      },
+      {
+        "id": "ravens",
+        "reason": "Most played this week"
+      },
+      {
+        "id": "tides",
+        "reason": "New in Harbor City"
+      }
+    ]
+  },
+  "search": {
+    "examples": {
+      "name": "hawks",
+      "city": "harbor",
+      "abbreviation": "HCH"
+    },
+    "recent": [
+      {
+        "id": "recent-hawks",
+        "query": "Harbor City Hawks",
+        "label": "Team · Coastal Pro League",
+        "image": "/media/design/logo-hawks.jpg",
+        "monogram": "H",
+        "kind": "team"
+      },
+      {
+        "id": "recent-film-room",
+        "query": "Film Room",
+        "label": "Show · Hawks",
+        "image": "/media/posters/video-ep-rugby-huddle.jpg",
+        "monogram": "F",
+        "kind": "show"
+      },
+      {
+        "id": "recent-mateo",
+        "query": "Mateo Torres",
+        "label": "Host · Hawks Daily",
+        "image": "/media/images/host-01.jpg",
+        "monogram": "MT",
+        "kind": "host"
+      }
+    ]
+  },
+  "playoff": {
+    "title": "Hawks vs Ravens · 2–2",
+    "badge": "Game 5 tonight",
+    "series": "Series 2–2"
+  },
+  "onboarding": {
+    "leagues": [
+      {
+        "id": "cpl",
+        "name": "Coastal Pro League",
+        "sport": "Football",
+        "teamCount": 8
+      },
+      {
+        "id": "mhl",
+        "name": "Metro Hoops League",
+        "sport": "Basketball",
+        "teamCount": 4
+      },
+      {
+        "id": "sbl",
+        "name": "Summer Ball League",
+        "sport": "Baseball",
+        "teamCount": 4
+      },
+      {
+        "id": "nil",
+        "name": "Northern Ice League",
+        "sport": "Hockey",
+        "teamCount": 4
+      },
+      {
+        "id": "cgc",
+        "name": "College Gridiron",
+        "sport": "College",
+        "teamCount": 4
+      },
+      {
+        "id": "csl",
+        "name": "Coast Soccer League",
+        "sport": "Soccer",
+        "teamCount": 4
+      }
+    ],
+    "clubs": [
+      {
+        "id": "lakeview-lynx",
+        "name": "Lakeview Lynx",
+        "shortName": "Lynx",
+        "leagueId": "mhl",
+        "logo": "/media/design/logo-lynx.jpg"
+      },
+      {
+        "id": "bay-city-blaze",
+        "name": "Bay City Blaze",
+        "shortName": "Blaze",
+        "leagueId": "mhl",
+        "logo": "/media/design/logo-blaze.jpg"
+      },
+      {
+        "id": "summit-owls",
+        "name": "Summit Owls",
+        "shortName": "Owls",
+        "leagueId": "mhl",
+        "logo": "/media/design/logo-owls.jpg"
+      },
+      {
+        "id": "harbor-city-tides",
+        "name": "Harbor City Tides",
+        "shortName": "Tides",
+        "leagueId": "mhl",
+        "logo": "/media/design/logo-tides.jpg"
+      },
+      {
+        "id": "millbrook-miners",
+        "name": "Millbrook Miners",
+        "shortName": "Miners",
+        "leagueId": "sbl",
+        "logo": "/media/design/logo-miners.jpg"
+      },
+      {
+        "id": "westport-pilots",
+        "name": "Westport Pilots",
+        "shortName": "Pilots",
+        "leagueId": "sbl",
+        "logo": "/media/design/logo-pilots.jpg"
+      },
+      {
+        "id": "northgate-foxes",
+        "name": "Northgate Foxes",
+        "shortName": "Foxes",
+        "leagueId": "sbl",
+        "logo": "/media/design/logo-foxes.jpg"
+      },
+      {
+        "id": "kingsbridge-crowns",
+        "name": "Kingsbridge Crowns",
+        "shortName": "Crowns",
+        "leagueId": "sbl",
+        "logo": "/media/design/logo-crowns.jpg"
+      },
+      {
+        "id": "lakeview-huskies",
+        "name": "Lakeview Huskies",
+        "shortName": "Huskies",
+        "leagueId": "nil",
+        "logo": "/media/design/logo-huskies.jpg"
+      },
+      {
+        "id": "summit-glaciers",
+        "name": "Summit Glaciers",
+        "shortName": "Glaciers",
+        "leagueId": "nil",
+        "logo": "/media/design/logo-glaciers.jpg"
+      },
+      {
+        "id": "bay-city-storm",
+        "name": "Bay City Storm",
+        "shortName": "Storm",
+        "leagueId": "nil",
+        "logo": "/media/design/logo-storm.jpg"
+      },
+      {
+        "id": "harbor-city-anchors",
+        "name": "Harbor City Anchors",
+        "shortName": "Anchors",
+        "leagueId": "nil",
+        "logo": "/media/design/logo-anchors.jpg"
+      },
+      {
+        "id": "riverside-state",
+        "name": "Riverside State",
+        "shortName": "Riverside",
+        "leagueId": "cgc",
+        "logo": "/media/design/logo-riverside.jpg"
+      },
+      {
+        "id": "hillcrest-tech",
+        "name": "Hillcrest Tech",
+        "shortName": "Hillcrest",
+        "leagueId": "cgc",
+        "logo": "/media/design/logo-hillcrest.jpg"
+      },
+      {
+        "id": "pinewood-college",
+        "name": "Pinewood College",
+        "shortName": "Pinewood",
+        "leagueId": "cgc",
+        "logo": "/media/design/logo-pinewood.jpg"
+      },
+      {
+        "id": "oak-valley",
+        "name": "Oak Valley",
+        "shortName": "Oak Valley",
+        "leagueId": "cgc",
+        "logo": "/media/design/logo-oak-valley.jpg"
+      },
+      {
+        "id": "harbor-city-rovers",
+        "name": "Harbor City Rovers",
+        "shortName": "Rovers",
+        "leagueId": "csl",
+        "logo": "/media/design/logo-rovers.jpg"
+      },
+      {
+        "id": "westport-united",
+        "name": "Westport United",
+        "shortName": "United",
+        "leagueId": "csl",
+        "logo": "/media/design/logo-united.jpg"
+      },
+      {
+        "id": "lakeview-athletic",
+        "name": "Lakeview Athletic",
+        "shortName": "Athletic",
+        "leagueId": "csl",
+        "logo": "/media/design/logo-athletic.jpg"
+      },
+      {
+        "id": "summit-rangers",
+        "name": "Summit Rangers",
+        "shortName": "Rangers",
+        "leagueId": "csl",
+        "logo": "/media/design/logo-rangers.jpg"
+      }
+    ],
+    "covers": {
+      "cpl": [
+        "/media/images/news-02-football-line.jpg",
+        "/media/posters/bg-football-packed-stadium.jpg",
+        "/media/posters/bg-field-night-aerial.jpg"
+      ],
+      "mhl": ["/media/images/news-01-basketball-action.jpg"],
+      "sbl": ["/media/images/news-08-baseball.jpg"],
+      "nil": ["/media/images/news-07-hockey.jpg"],
+      "cgc": [
+        "/media/images/news-02-football-line.jpg",
+        "/media/posters/bg-football-packed-stadium.jpg"
+      ],
+      "csl": [
+        "/media/posters/short-05-soccer-packed-stadium.jpg",
+        "/media/posters/video-ep-free-kick-goal.jpg"
+      ]
+    }
+  }
+}
